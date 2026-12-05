@@ -1,0 +1,20 @@
+Package: com.posterforge.wallpapers
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: PosterForge
+Installed-Size: 452
+Depends: firmware (>= 16.0), firmware (<< 17.0), preferenceloader, unzip
+Conflicts: com.posterforge.wallpapers-rootful
+Filename: debs/com.posterforge.wallpapers_0.1.0_iphoneos-arm64.deb
+Size: 42670
+MD5sum: 96970c93442d48aaacf9b53020da2b9e
+SHA1: faed21237c4d3fd054eb21afba8bdc1911af71c3
+SHA256: dd34425e1f2f541df0a9849f4c0364ecb5b6f054a267f3356f62440bdc480658
+Section: Tweaks
+Priority: optional
+Homepage: https://mubixbyte.github.io/PosterForge/
+Description: On-device custom photo, video and Tendies posters for the iOS 16 wallpaper gallery.
+Author: PosterForge
+Depiction: https://mubixbyte.github.io/PosterForge/
+Name: PosterForge
+
